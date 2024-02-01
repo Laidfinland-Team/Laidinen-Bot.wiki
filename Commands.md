@@ -1,9 +1,9 @@
 # Main commands
 
-`help`
+`help` - Список всех команд (возвращает скиптованный emed)
 
-`ping`
+`ping` - Скорость связи с ботом / Базовая команада проверки бота
 
 # Channel commands
 
-`thebestchannel`
+`thebestchannel` - Лучший канал про отношения (возвращает embed)
