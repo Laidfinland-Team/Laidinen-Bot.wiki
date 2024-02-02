@@ -7,3 +7,7 @@
 # Channel commands
 
 `thebestchannel` - Лучший канал про отношения (возвращает embed)
+
+# Games commands
+
+`russian_roulette` - Русская рулетка (в случаи порожения мут)
