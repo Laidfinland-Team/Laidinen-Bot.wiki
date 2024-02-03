@@ -11,3 +11,7 @@
 # Games commands
 
 `russian_roulette` - Русская рулетка (в случаи порожения мут)
+
+# Teammate find commands 
+
+`find_teammate` - Команда для поиска тиммейтов
